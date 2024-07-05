@@ -29,4 +29,9 @@ As a developer you can:
 
 
 
--
+### Balance
+You can use the balance request to find out what´s the amount available on a credit card...
+
+GET operation is only possible for this request
+Endpoint- 
+**{{baseUrl}}/v1/balance**
